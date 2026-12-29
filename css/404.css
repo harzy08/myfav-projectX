@@ -13,7 +13,7 @@
   gap: 30px;
 }
 .error-page__code {
-  font-family: Outfit, Arial, sans-serif;
+  font-family: "Outfit", sans-serif !important;
   font-size: clamp(150px, 28vw, 360px);
   line-height: 0.85;
   font-weight: 500;
