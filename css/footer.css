@@ -1,0 +1,28 @@
+.footer {
+  min-height: 25.1rem;
+  padding: 2.9rem 3.6rem 4.2rem 4.2rem;
+  border-radius: 3.2rem 3.2rem 0 0;
+  background: #151419;
+  display: grid;
+  grid-template-columns: 27.3rem 32.6rem 23.1rem 20.6rem auto;
+  grid-template-areas: "brand contact documents platform account" "copy contact documents platform account";
+  grid-template-rows: 1fr auto;
+}
+.footer__brand { grid-area: brand; }
+.footer__brand img { width: 14.8rem; }
+.footer__copy { grid-area: copy; align-self: end; margin-bottom: 0.8rem; color: #98929f; }
+.footer__contact { grid-area: contact; display: flex; flex-direction: column; align-items: start; padding: 2px 0 0.8rem; }
+.footer__documents { grid-area: documents; }
+.footer__platform { grid-area: platform; }
+.footer__title, .footer__cta { font-size: 1.8rem; line-height: 2.3rem; }
+.footer__contact, .footer__copy { font-size: 1.4rem; font-weight: 300; }
+.footer__text { width: 11.6rem; color: #aca6ba; line-height: 1.4rem; margin-bottom: 2.6rem; }
+.footer__social { display: flex; gap: 0.7rem; }
+.footer__social li { display: grid; justify-items: center; gap: 0.4rem; }
+.footer__social img { width: 3.4rem; transition: transform .2s; }
+.footer__social img:hover { transform: translateY(-0.3rem); }
+.footer__social span { font-size: 0.8rem; font-weight: 400; }
+.footer__social li:nth-child(4) span { color: #9d64fc; }
+.footer__mail { margin-top: auto; }
+.footer__list { display: grid; margin-top: 1.4rem; gap: 0.7rem; font-size: 1.1rem; font-weight: 300; line-height: 1.4rem; color: #99929e; }
+.footer__cta { grid-area: account; display: flex; flex-direction: column; gap: 2rem; }

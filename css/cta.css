@@ -1,0 +1,14 @@
+.try {
+  position: relative;
+  min-height: 74.7rem;
+  padding: 12.1rem 0 0;
+  text-align: center;
+  background: url("../img/trial-wave.png") 0 6.3rem/100% 65.4rem no-repeat,
+              linear-gradient(black 30%, transparent 42%) top/100% 100% no-repeat,
+              url("../img/cta-bg.jpg") 0.5rem 4.8rem/126rem 65.5rem no-repeat;
+}
+.try h2 { margin-left: 2.4rem; font-size: 8rem; line-height: 7.5rem; letter-spacing: -.041em; }
+.try .gradient { margin: auto; background-image: linear-gradient(110deg, white 9%, #693ab5 97%); }
+.try__tag { position: absolute; left: 2rem; top: 3.1rem; font-size: 1.2rem; font-weight: 300; color: #aaa; }
+.try .btn { margin: 26.1rem 0 0 0.7rem; }
+.footer { position: relative; margin-top: -3rem; }

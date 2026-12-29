@@ -1,0 +1,10 @@
+<svg width="1280" height="790" viewBox="0 0 1280 790" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="thread"><stop stop-color="#985abe"/><stop offset="1" stop-color="#56699b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#564280"/><stop offset="1" stop-color="#28223e"/></linearGradient>
+</defs>
+<g fill="none" stroke-width="2.7">
+ <path d="M129 485 Q208 428 346 452" stroke="url(#thread)"/>
+ <path d="M1073 58 1114 29" stroke="url(#edge)"/>
+ <path d="M1186 54 Q1230 29 1280 16" stroke="#1c1030" stroke-width="6"/>
+</g></svg>

@@ -1,0 +1,172 @@
+.hero {
+  background: url("../img/threads.svg") left top/100% 79rem no-repeat,
+              url("../img/ribbon.png") left top/100% 79rem no-repeat,
+              linear-gradient(black, transparent) left top/100% 8rem no-repeat,
+              radial-gradient(ellipse at center, black 55%, transparent 71%) left 40rem/41rem 12rem no-repeat,
+              url("../img/hero-bg.jpg") left top/100% 79rem no-repeat;
+}
+.hero__inner {
+  position: relative;
+  min-height: 81.9rem;
+  padding: 15rem 7.9rem 0;
+}
+.hero h1 { font-size: 8.2rem; line-height: 8rem; font-weight: 500; letter-spacing: -.021em; color: #efefef; }
+.hero .gradient {
+  font-weight: 400;
+  background-image: linear-gradient(65deg, #8859c8, #ece6f8 94%);
+}
+.hero__lead { margin: 3.7rem 0 0 0.8rem; font-size: 2.33rem; line-height: 2.7rem; letter-spacing: -.024em; }
+.hero__lead mark { color: white; background: #5e29b7; box-shadow: 0 0 0 2px #5e29b7; border-radius: 0.4rem; }
+.hero__lead a { display: inline-block; margin-left: 0.5rem; }
+.hero__lead img { width: 2.7rem; filter: brightness(.55) sepia(1) saturate(6) hue-rotate(220deg); }
+.hero__scroll {
+  position: absolute;
+  right: 4.2rem;
+  top: 34.8rem;
+  width: 6.7rem;
+  height: 6.7rem;
+  border: 1.5px solid #9762da;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 1rem 1rem #2413407a, 0 0 0 2.5rem #7934ae10, 0 0 0 2.6rem #ac6cef17;
+  transition: transform .2s;
+}
+.hero__scroll svg { width: 2rem; height: 2rem; overflow: visible; }
+.hero__scroll:hover { transform: translateY(0.5rem); }
+.exchanges {
+  margin: 13.9rem 0 0 0.6rem;
+  width: 107.3rem;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.3rem;
+}
+.exchange, .partner__logo {
+  display: grid;
+  place-items: center;
+  transition: background .25s, transform .25s;
+}
+.exchange { position: relative; height: 8rem; border-radius: 2.2rem; background: #0f0915; }
+.exchange:hover { background: #17112b; transform: translateY(-0.4rem); }
+.exchange img { width: auto; height: auto; }
+.exchange:first-child img { width: 9.5rem; }
+.exchange:nth-child(2) img { width: 6.6rem; }
+.exchange:nth-child(3) img { width: 6.8rem; }
+.exchange:nth-child(4) img { width: 5.6rem; }
+.exchange--soon img { width: 5.7rem; opacity: .4; }
+.exchange__badge {
+  position: absolute;
+  top: 1.1rem;
+  right: 1.4rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.6rem;
+  background: #52307f;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.manage {
+  position: relative;
+  margin-top: -3.1rem;
+  min-height: 77.5rem;
+  padding-top: 6.85rem;
+  border-radius: 3.2rem 3.2rem 0 0;
+  background: black;
+  text-align: center;
+}
+.manage h2 {
+  margin-left: 11.1rem;
+  width: 100rem;
+  font-size: 5.5rem;
+  font-weight: 300;
+  line-height: 6.3rem;
+  letter-spacing: -.03em;
+  background-image: linear-gradient(109deg, white 13%, #8259bf 91%);
+}
+.manage__media { position: relative; width: 55.2rem; margin: 2.15rem 0 0 33.6rem; }
+.manage__media::before {
+  content: "";
+  position: absolute;
+  left: -10rem;
+  top: 14.6rem;
+  width: 10rem;
+  height: 27rem;
+  background: url("../img/coins.png") center/contain no-repeat;
+}
+.manage__media > img { width: 100%; }
+.manage__media .play { position: absolute; left: 22.5rem; top: 12.3rem; width: 7.3rem; }
+.numbers {
+  position: relative;
+  min-height: 93.2rem;
+  background: url("../img/volume-wave.png") left 7.2rem/100% 86rem no-repeat,
+              url("../img/numbers-bg.jpg") left 5.2rem/100% 85rem no-repeat;
+}
+.numbers .sec-head__title { position: relative; top: -0.5rem; font-size: 4.65rem; font-weight: 500; letter-spacing: -.02em; }
+.numbers .sec-head__tag { margin-top: 1.2rem; }
+.numbers__big { margin: 2.5rem 0 0 8.2rem; font-size: 20.2rem; line-height: 1; font-weight: 300; letter-spacing: -.04em; }
+.numbers__label { margin: 2.35rem 0 0 8.7rem; font-size: 3.1rem; line-height: 3.3rem; letter-spacing: -.025em; max-width: 23.2rem; }
+.numbers__note { position: absolute; left: 8.7rem; top: 60.9rem; font-size: 1.2rem; line-height: 1; font-weight: 300; color: #8a829d; }
+.numbers__cards { position: absolute; right: 1.8rem; bottom: 6.3rem; display: flex; gap: 1.8rem; }
+.stat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30.2rem;
+  height: 23.3rem;
+  padding: 2.3rem 2.5rem 2.6rem;
+  --frame: linear-gradient(105deg, #ccc, #532990 76%);
+}
+.stat-card + .stat-card { --frame: linear-gradient(70deg, #532990, #ccc 78%); }
+.stat-card::before { height: auto; bottom: 0; padding: 1px; border-radius: 3.2rem; }
+.stat-card strong { font-size: 6.4rem; font-weight: 300; line-height: 1; letter-spacing: -.04em; }
+.stat-card span { font-size: 1.6rem; line-height: 1.7rem; margin-left: 0.4rem; }
+
+.numbers__big { white-space: nowrap; line-height: 1; }
+.currency, .plus, .amp {
+  display: inline-block;
+  color: transparent;
+  overflow: hidden;
+  background: center/contain no-repeat;
+}
+.currency {
+  width: .445em;
+  height: .8em;
+  vertical-align: -.13em;
+  background-image: url("../img/icons/dollar.svg");
+  margin-right: .012em;
+}
+.plus {
+  width: .45em;
+  height: .45em;
+  margin-left: .052em;
+  vertical-align: .09em;
+  background-image: linear-gradient(white,white), linear-gradient(white,white);
+  background-size: 100% 11%, 11% 100%;
+}
+.amp {
+  margin-left: .09em;
+  text-indent: 200%;
+  white-space: nowrap;
+  width: .68em;
+  height: .73em;
+  background-image: url("../img/icons/ampersand.svg");
+  vertical-align: -.01em;
+}
+.manage__media::after {
+  position: absolute;
+  content: "";
+  top: 45%;
+  right: -7.3%;
+  width: 15%;
+  aspect-ratio: 2;
+  background: url("../img/coin.png") center/contain no-repeat;
+}
+
+@media (min-width: 901px) {
+  .exchange img { transform: translateX(-0.35rem); }
+  .exchange:first-child img { transform: translateX(-0.8rem); }
+  .exchange:last-child img { transform: none; }
+  .hero__scroll { backdrop-filter: blur(4px); }
+  .exchange { box-shadow: 0 0 0.65rem #13092c5e; }
+  .hero__lead mark { line-height: 1; display: inline-block; }
+}
